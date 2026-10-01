@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a **fourth-year Ph.D. candidate** in the [Department of Computer Science and Engineering](https://www.uta.edu/academics/schools-colleges/engineering/academics/departments/cse) at [The University of Texas at Arlington](https://www.uta.edu/), supervised by [Prof. Junzhou Huang](https://ranger.uta.edu/~huang/).  
+I am a **fifth-year Ph.D. candidate** in the [Department of Computer Science and Engineering](https://www.uta.edu/academics/schools-colleges/engineering/academics/departments/cse) at [The University of Texas at Arlington](https://www.uta.edu/), supervised by [Prof. Junzhou Huang](https://ranger.uta.edu/~huang/).  
 Before that, I obtained a Bachelor of Applied Bioscience from [Chu Kochen Honors College](http://ckc.zju.edu.cn/ckcen/) at [Zhejiang University](https://www.zju.edu.cn/english/).
 
 My research interests lie broadly in the following areas:  
@@ -18,11 +18,14 @@ My research interests lie broadly in the following areas:
 
 You can find my CV here: [Qifeng Zhou's CV](../assets/Qifeng_Zhou.pdf)
 
-🚀 I am actively looking for **Summer 2026 internship** and academic collaboration opportunities. Feel free to reach out via email!
+🚀 I am actively looking for **Full time or internship** and academic collaboration opportunities. Feel free to reach out via email!
 
 ---
 
 ## News
+- 2026.06: One paper is accepted by **ECCV 2026**! 🎉  
+- 2026.05: Start Research Intern in **PathAI**! 🎉  
+- 2026.02: One paper is accepted by **CVPR 2026**! 🎉 
 - 2025.06: Two papers are accepted by **MICCAI 2025**! 🎉 
 - 2025.06: Start Research Intern in **Genmab**! 🎉 
 - 2025.01: One paper is accepted by **ISBI 2025**! 🎉  
@@ -33,25 +36,30 @@ You can find my CV here: [Qifeng Zhou's CV](../assets/Qifeng_Zhou.pdf)
 
 ## Selected Publications
 
-1. **Qifeng Zhou**, Thao M Dang, Yuzhi Guo, Hehuan Ma, Wenliang Zhong, Saiyang Na, Jean Gao and Junzhou Huang,
+1. **Qifeng Zhou**, Wenliang Zhong, Thao M Dang, Hehuan Ma, Saiyang Na, Yuzhi Guo, Junzhou Huang,
+   *"Histopathology Multi-modal Embedding for Pathology Composed Retrieval"*,
+   **ECCV 2026**. 
+
+2. Saiyang Na, Feng Jiang, **Qifeng Zhou**, Wenliang Zhong, Thao M Dang, Yuzhi Guo, Hehuan Ma, Chunyuan Li, Weizhi An, Junzhou Huang,
+   *"Hyperbolic Gramian Volumes for Multimodal Alignment"*,
+   **CVPR 2026**. 
+
+3. **Qifeng Zhou**, Thao M Dang, Yuzhi Guo, Hehuan Ma, Wenliang Zhong, Saiyang Na, Jean Gao and Junzhou Huang,
    *"Contrastive Pretraining for Computational Pathology With Visual Language Models"*,
    **ISBI 2025**. 
 
-2. **Qifeng Zhou**, Wenliang Zhong, Yuzhi Guo, Michael Xiao, Hehuan Ma, and Junzhou Huang,  
-   *"PathM3: A Multimodal Multi-Task Multiple Instance Learning Framework for Whole Slide Image Classification and Captioning"*,  
+4. **Qifeng Zhou**, Wenliang Zhong, Yuzhi Guo, Michael Xiao, Hehuan Ma, and Junzhou Huang,  
+   *"PathM3: A Multimodal Multi-Task Multiple Instance Learning Framework for Whole Slide Image Classification and Captioning"*,
    **MICCAI 2024**.
-   
-4. Thao Dang, Haiqing Li, Yuzhi Guo, Hehuan Ma, Feng Jiang, Yuwei Miao, **Qifeng Zhou**, Jean Gao, and Junzhou Huang,
-   *"HAGE: Hierarchical Alignment Gene-Enhanced Pathology Representation Learning with Spatial Transcriptomics"*,
-   **MICCAI 2025**.
-
-6. Thao M. Dang, Yuzhi Guo, Hehuan Ma, **Qifeng Zhou**, Saiyang Na, Jean Gao, and Junzhou Huang,  
-   *"MFMF: Multiple Foundation Model Fusion Networks for Whole Slide Image Classification"*,  
-   **ACM BCB 2024**.  
 
 ---
 
 ## Experience
+- **Machine Learning Intern** @ **PathAI**
+  *Boston, MA, USA*
+  *May 2026 - Now*
+  - Molecular-guided WSI foundation model
+  
 - **Digital Pathology Intern** @ **Genmab**
   *Princeton, NJ, USA*
   *Jun. 2025 - Aug. 2025*
